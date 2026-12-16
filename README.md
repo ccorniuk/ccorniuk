@@ -1,9 +1,9 @@
 # Cameron Corniuk
 
-**AI Systems Architect | Marketing Ops · RevOps**  
+**Applied AI Architect & Builder**  
 *Systems That Work. No Hype. No Buzzwords. No BS.*
 
-I design and run AI-powered operational systems: multi-agent workflows, structured quality gates, and practical integrations with the business tools people already use. Most of my proof comes from 15+ years in B2B SaaS marketing operations and RevOps.
+I design and ship working multi-agent workflows, portable AI tools, and automated creative production pipelines. Backed by 15+ years running real-world enterprise operations (Marketing Ops & RevOps).
 
 Everything here comes out of real production setups I run daily across Antigravity, Claude Code, Codex, and ChatGPT. Frameworks are shared openly because the value lives in execution, not secrecy.
 
